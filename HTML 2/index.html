@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Социальная сеть</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        border: 0;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        background-color: rgb(235, 235, 235)
+        padding: 20px;
+      }
+      nav {
+        background-color: rgb(66, 66, 66);
+        width: 100%;
+        padding: 20px;
+      }
+      nav ul {
+        display: flex;
+        justify-content: space-around;
+        padding: 15px 0px;
+        list-style: none;
+      }
+      nav a {
+        color: white;
+        font-size: 16px;
+        text-decoration: none;
+        padding: 10px 20px;
+        transition: color 0.3ms;
+      }
+      nav a:hover {
+        color:blue
+      }
+      .user-card {
+        max-width: 500px;
+        margin: 40px auto;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      .card-header {
+        height: 150px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        position: relative;
+      }
+      .avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 4px white;
+        position: absolute;
+        bottom: -50px;
+        left: 50%;
+        transform: translateX(-50%);
+        overflow: hidden;
+      }
+      .avatar-img {
+        width: 100%
+        height: auto
+      }
+      .card-content {
+        padding: 60px 20px 20px 20px;
+      }
+      .content-wrapper{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .user-info {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+      }
+      .user-name {
+        font-size: 24px;
+        font-weight: 200;
+        color: #333;
+      }
+      .user-status {
+        color: #666;
+      }
+      .btn {
+        background-color: #4a76a8;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 20px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3ms;
+      }
+      .btn:hover {
+        background-color: #3a5f8a;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="#">Главная</a></li>
+        <li><a href="#">Друзья</a></li>
+        <li><a href="#">Новости</a></li>
+        <li><a href="#">Интересы</a></li>
+        <li><a href="#">Настройки</a></li>
+      </ul>
+    </nav>
+    <div class="user-card">
+      <div class="card-header">
+        <div class="avatar">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1682088935745-089fbb1dc447?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Аватар"
+          />
+        </div>
+      </div>
+      <div class="card-content">
+        <div class="content-wrapper">
+          <div class="user-info">
+            <h2 class="user-name">Александр Петров</h2>
+            <p class="user-status">
+              Frontend разработчик | Люблю путешествовать
+            </p>
+          </div>
+          <button class="btn">Подписаться</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
